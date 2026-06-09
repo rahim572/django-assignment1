@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Welcome to Movie Collection</h1>
+
+<p>
+Browse your favorite movies.
+</p>
+
+<a href="{% url 'movie_list' %}">
+View Movies
+</a>
+
+{% endblock %}

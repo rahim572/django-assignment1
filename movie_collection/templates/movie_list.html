@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Movie List</h1>
+
+<ul>
+
+{% for id, movie in movies.items %}
+
+<li>
+
+<a href="{% url 'movie_detail' id %}">
+    {{ movie.title }}
+</a>
+
+</li>
+
+{% endfor %}
+
+</ul>
+
+{% endblock %}
